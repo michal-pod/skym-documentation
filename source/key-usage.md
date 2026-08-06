@@ -1,12 +1,12 @@
 # Key Usage & Confirmation
 
-## How SKYM handles signing requests
+## How SARU handles signing requests
 
-When an SSH client requests a signing operation, SKYM evaluates the request in three steps:
+When an SSH client requests a signing operation, SARU evaluates the request in three steps:
 
 1. **Match keys:** the agent enumerates loaded keys and determines which key(s) match the request.
-2. **Destination constraints:** if a candidate key has destination constraints configured (allowed hosts/principals), SKYM evaluates the request data against those constraints and excludes keys that do not match.
-3. **Confirmation rules:** if a key is configured to require confirmation and no remembered decision exists for the request, SKYM shows a confirmation dialog to the user.
+2. **Destination constraints:** if a candidate key has destination constraints configured (allowed hosts/principals), SARU evaluates the request data against those constraints and excludes keys that do not match.
+3. **Confirmation rules:** if a key is configured to require confirmation and no remembered decision exists for the request, SARU shows a confirmation dialog to the user.
 
 ## Confirmation dialog
 ![Confirmation dialog](./images/confirm_ssh.png)
@@ -19,15 +19,15 @@ The confirmation dialog shows information about the request including the key co
 
 ## Remember durations and auto-decline
 
-- The dialog's "Don't ask again for" control lets users select a timeout after which SKYM will automatically re-prompt.
+- The dialog's "Don't ask again for" control lets users select a timeout after which SARU will automatically re-prompt.
 - There may be a global auto-decline timeout setting that declines unanswered prompts after a fixed period; consult Settings for notification and auto-decline options.
 
 ## Compatibility notes (PuTTY, Windows OpenSSH)
 
-- **PuTTY/Pageant:** SKYM provides Pageant compatibility so PuTTY-family clients can request keys through the expected Pageant interface; confirmation dialogs are shown by SKYM when requests arrive. PuTTY **don't support destination constraints**, keys with destination constraints will be ignored by PuTTY even if they match otherwise.
-- **Windows OpenSSH:** SKYM exposes a named-pipe interface compatible with Windows OpenSSH agent expectations; clients using the Windows OpenSSH agent mechanism will be routed to SKYM when enabled.
+- **PuTTY/Pageant:** SARU provides Pageant compatibility so PuTTY-family clients can request keys through the expected Pageant interface; confirmation dialogs are shown by SARU when requests arrive. PuTTY **don't support destination constraints**, keys with destination constraints will be ignored by PuTTY even if they match otherwise.
+- **Windows OpenSSH:** SARU exposes a named-pipe interface compatible with Windows OpenSSH agent expectations; clients using the Windows OpenSSH agent mechanism will be routed to SARU when enabled.
 
 ## Security model
 
 - Private key material remains in the agent process and is never written to external processes.
-- SKYM enforces UI-level constraints and destination constraints at runtime before performing cryptographic operations.
+- SARU enforces UI-level constraints and destination constraints at runtime before performing cryptographic operations.

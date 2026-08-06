@@ -2,12 +2,12 @@
 
 ## Overview
 
-Settings control global SKYM behavior: integration modes, notification preferences, auto-start, and Hyper-V integration options. Settings are available from the tray menu.
+Settings control global SARU behavior: integration modes, notification preferences, auto-start, and Hyper-V integration options. Settings are available from the tray menu.
 
 ## Integration settings
 ![Integration settings](./images/settings_integrations.png)
 
-- **Launch at Windows startup:** enable to start SKYM automatically when the user logs in.
+- **Launch at Windows startup:** enable to start SARU automatically when the user logs in.
 - **Pageant compatibility:** enable to provide a Pageant-compatible interface for PuTTY and related clients.
 - **Windows OpenSSH named-pipe support:** enable to expose a named-pipe agent endpoint compatible with Windows OpenSSH clients.
 - **Hyper-V integration:** choose to enable integration with Hyper-V to discover VMs and provide key access for guests.
@@ -33,5 +33,5 @@ Settings control global SKYM behavior: integration modes, notification preferenc
 - This page is visible only when Hyper-V is installed.
 - VM access can be disable/enabled using double click on a VM entry or pressing space when selected.
 - Use "Rescan" to refresh the VM list, and "Delete" to remove a VM entry.
-- Rescanning the Hyper-V menu requires elevated permissions; SKYM will prompt for consent if needed.
+- Rescanning the Hyper-V menu requires elevated permissions; SARU will prompt for consent if needed.
 - If elevated permissions are unavailable, user can add VM entries manually using the VM GUID and name.

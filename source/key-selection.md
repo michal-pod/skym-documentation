@@ -1,6 +1,6 @@
 # Key Selection
 
-When multiple keys are available, SKYM presents a Key Selection dialog allowing the user to pick which key to use.
+When multiple keys are available, SARU presents a Key Selection dialog allowing the user to pick which key to use.
 
 ## Selection dialog
 ![Key selection](./images/key_selection.png)
@@ -12,8 +12,8 @@ When multiple keys are available, SKYM presents a Key Selection dialog allowing 
 
 ## Automatic selection rules
 
-- SKYM attempts to automatically narrow candidates using destination constraints (allowed hosts/principals/app identifiers). Keys that do not match the request are excluded from the candidate list.
-- If only one candidate remains after applying constraints and policy, SKYM will use that key without showing the selection dialog.
+- SARU attempts to automatically narrow candidates using destination constraints (allowed hosts/principals/app identifiers). Keys that do not match the request are excluded from the candidate list.
+- If only one candidate remains after applying constraints and policy, SARU will use that key without showing the selection dialog.
 
 ## Tips
 

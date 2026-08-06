@@ -1,5 +1,5 @@
-# SKYM - SSH KeY manager - Documentation
-This repository contains the documentation for SKYM, a Windows SSH agent and key manager. The documentation covers installation, usage, features, and configuration of SKYM.
+# SARU - SSH Agent Replacement Utility - Documentation
+This repository contains the documentation for SARU, a Windows SSH agent and key manager. The documentation covers installation, usage, features, and configuration of SARU.
 
 ## Building the documentation
 The documentation is written in Markdown and can be built using Sphinx.

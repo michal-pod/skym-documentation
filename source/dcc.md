@@ -1,10 +1,10 @@
 # Destination constraints generator
-SKYM includes a utility to help generate destination constraints for SSH keys. Destination constraints restrict which hosts, principals a key can be used with.
+SARU includes a utility to help generate destination constraints for SSH keys. Destination constraints restrict which hosts, principals a key can be used with.
 
 In the future this tool this tool may be extended to generate destrination constraints files from YAML/JSON input or other formats. For now this is simple to that can by used this way:
 
 ```powershell
-skym-dcc <known_hosts> <outfile> <constraints...>
+saru-dcc <known_hosts> <outfile> <constraints...>
 ```
 Where:
 - `<known_hosts>` is a path to a known_hosts file containing host keys, is's recommened to create this file using `ssh-keyscan` to gather host keys from target servers. Current version od Windows SSH (9.5p2) keyscan have bug that prevent it from scanning keys.

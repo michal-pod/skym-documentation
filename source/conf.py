@@ -6,10 +6,10 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'SKYM - SSH KeY manager'
-copyright = '2025, Michał Podsiadlik'
+project = 'SARU - SSH Agent Replacement Utility'
+copyright = '2025-2026, Michał Podsiadlik'
 author = 'Michał Podsiadlik <michal@nglab.net>'
-release = '25.12.16'
+release = '26.08'
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
@@ -30,6 +30,12 @@ html_static_path = ['_static']
 latex_elements = {
   'extraclassoptions': 'openany,oneside'
 }
+
+# Keep the generated LaTeX/PDF filename stable instead of deriving it from
+# the human-readable project title above.
+latex_documents = [
+    ('index', 'SARU-ssh-agent.tex', project, author, 'manual'),
+]
 
 latex_logo = 'images/logo.png'
 latex_show_urls = 'footnote'
