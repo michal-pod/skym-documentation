@@ -11,7 +11,7 @@ When an SSH client requests a signing operation, SARU evaluates the request in t
 ## Confirmation dialog
 ![Confirmation dialog](./images/confirm_ssh.png)
 
-The confirmation dialog shows information about the request including the key comment, fingerprint, requesting application (when available), and optional extra lines. The user can choose to:
+The confirmation dialog shows information about the request including the key comment, fingerprint, requesting application (when available), and optional extra lines. When a Windows request reaches SARU through a configured intermediary such as `ssh.exe` or `plink.exe`, it shows both the application that launched the intermediary and the connecting executable. The user can choose to:
 
 - **Allow:** perform the signing operation.
 - **Deny:** refuse the signing operation.
@@ -26,6 +26,7 @@ The confirmation dialog shows information about the request including the key co
 
 - **PuTTY/Pageant:** SARU provides Pageant compatibility so PuTTY-family clients can request keys through the expected Pageant interface; confirmation dialogs are shown by SARU when requests arrive. PuTTY **don't support destination constraints**, keys with destination constraints will be ignored by PuTTY even if they match otherwise.
 - **Windows OpenSSH:** SARU exposes a named-pipe interface compatible with Windows OpenSSH agent expectations; clients using the Windows OpenSSH agent mechanism will be routed to SARU when enabled.
+- **Originating-process detection:** the intermediary list is configurable in [Notification settings](settings.md#notification-settings). It affects the application name shown in confirmation and key-selection dialogs, not access to the agent.
 
 ## Security model
 

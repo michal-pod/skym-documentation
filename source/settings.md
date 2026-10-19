@@ -22,8 +22,14 @@ Settings control global SARU behavior: integration modes, notification preferenc
 - **Notify when key operation is declined:** notify when a request is denied.
 - **Require confirmation for every use:** force confirmations globally (overrides per-key remembered decisions).
 - **Show key selection when multiple keys are available:** force the selection dialog whenever more than one key could be used.
-- **Auto-decline request after 30 seconds:** automatically decline unanswered confirmation prompts oraz key list selection after a timeout.
+- **Auto-decline request after 30 seconds:** automatically decline unanswered confirmation prompts and key list selection after a timeout.
 - **Force notifications on top:** ensure that key selection and confirmation dialogs are shown on top of other windows.
+- **Show originating process:** when a request reaches SARU through a configured intermediary such as `ssh.exe` or `plink.exe`, show the application that launched that intermediary. Confirmation and key-selection dialogs display both the originating application and the connecting executable.
+- **Edit...:** open the list of executables that SARU skips while walking the parent-process chain. Add or remove entries when another SSH wrapper should be treated as an intermediary. The initial list contains the standard Windows OpenSSH client and detected PuTTY `plink.exe` installations.
+
+![Skipped executables](./images/skipped_applications.png)
+
+The list affects only how SARU identifies and displays the requesting application; it does not block an executable from using the agent.
 
 
 ## Hyper-V settings

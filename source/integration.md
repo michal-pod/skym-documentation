@@ -12,6 +12,12 @@
 - To use SARU with Windows' OpenSSH clients, enable the named-pipe compatibility in Settings.
 - SARU exposes a named-pipe endpoint compatible with the standard Windows OpenSSH agent expectations. Clients that use the OpenSSH agent mechanism should discover and use SARU's named pipe when this mode is enabled.
 
+### Identifying the originating application
+
+OpenSSH clients and PuTTY's `plink.exe` often act as intermediaries for a terminal, IDE, or another SSH-capable application. With **Show originating process** enabled, SARU follows the parent-process chain past configured intermediaries and presents the first non-intermediary application in confirmation and key-selection dialogs. The direct executable is retained in the dialog as the application it is using.
+
+Use **Settings → Notifications → Edit...** to adjust the intermediary list. This changes request attribution only; it does not grant or deny agent access to any executable.
+
 
 
 ## WSL2 integration

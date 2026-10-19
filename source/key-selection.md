@@ -9,6 +9,7 @@ When multiple keys are available, SARU presents a Key Selection dialog allowing 
 - Use the arrow keys or mouse to select a key and click "Select" or press Enter to proceed.
 - When autodecline is enabled, the dialog will automatically close after a timeout if no selection is made. 
 - If the dialog is closed without a selection, then agent will send empty response to the client (without keys).
+- For Windows requests sent through a configured intermediary such as `ssh.exe` or `plink.exe`, SARU identifies the application that started that intermediary. The dialog shows the originating application together with the executable it is using.
 
 ## Automatic selection rules
 

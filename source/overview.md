@@ -12,6 +12,7 @@ SARU is a Windows SSH agent and key manager that provides a secure, user-friendl
 - Compatibility with Pageant-style clients and with Windows OpenSSH via a named-pipe interface.
 - Hyper-V integration to assist in exposing keys to guest VMs.
 - Notifications for key usage, operations, and declined requests.
+- Originating-process detection for SSH requests launched through OpenSSH or PuTTY helpers.
 
 ## Agent protocol support
 
